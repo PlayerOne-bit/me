@@ -4,14 +4,12 @@
 - Make an offline AI reviewer (Soon)
 - Make a PaborMo App (Soon)
 
-## __STI Legazpi eVoter__  
+## __Roblox The Tundra__  
 
 ### Tech Stack:
-- TypeScript + C# — programming languages
-- React.js — frontend app
-- ASP.NET Core (.NET 10) — backend API
-- PostgreSQL — database, hosted on Neon
-- Render — backend API hosting via Docker
-- Cloudflare — static app download site hosting
+- Lua (Programming Language) 
+- Roblox Studio (IDE) 
+- ChatGPT Plus using Astra 6.3 MAX
 
 ### Requirements:
+- mix of dead rails and 99 nights
